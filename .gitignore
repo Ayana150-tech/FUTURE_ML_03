@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+*.log
+
+# Data & Results (Keep repo lightweight)
+data/*.csv
+results/
+screening_results.csv
+*.xlsx
+
+# Jupyter Checkpoints (if you use notebooks later)
+.ipynb_checkpoints/
+
+# Environment & Secrets
+.env
+*.key
